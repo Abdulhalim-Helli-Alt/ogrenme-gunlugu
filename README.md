@@ -6,3 +6,4 @@ Bu depoda bilgisayar mühendisliği derslerimde ve kendi çalışmalarımda öğ
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 14.12.2026 | C++ std::list Kullanımı | [listeler/liste.md](listeler/liste.md) |
